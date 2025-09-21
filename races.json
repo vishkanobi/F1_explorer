@@ -1,0 +1,171 @@
+[
+    {
+      "name": "Australian Grand Prix",
+      "location": "Albert Park, Melbourne, Australia",
+      "date": "2025-03-14",
+      "circuit": "Albert Park Circuit",
+      "image": "images/australia.avif"
+    },
+    {
+      "name": "Chinese Grand Prix",
+      "location": "Shanghai, China",
+      "date": "2025-03-21",
+      "circuit": "Shanghai International Circuit",
+      "image": "images/shanghai.avif"
+    },
+    {
+      "name": "Japanese Grand Prix",
+      "location": "Suzuka, Japan",
+      "date": "2025-04-04",
+      "circuit": "Suzuka International Racing Course",
+      "image": "images/suzuka.avif"
+    },
+    {
+      "name": "Bahrain Grand Prix",
+      "location": "Sakhir, Bahrain",
+      "date": "2025-04-11",
+      "circuit": "Bahrain International Circuit",
+      "image": "images/bahrain.avif"
+    },
+    {
+      "name": "Saudi Arabian Grand Prix",
+      "location": "Jeddah, Saudi Arabia",
+      "date": "2025-04-18",
+      "circuit": "Jeddah Street Circuit",
+      "image": "images/jeddah.avif"
+    },
+    {
+      "name": "Miami Grand Prix",
+      "location": "Miami, USA",
+      "date": "2025-05-02",
+      "circuit": "Miami International Autodrome",
+      "image": "images/miami.avif"
+    },
+    {
+      "name": "Emilia-Romagna Grand Prix",
+      "location": "Imola, Italy",
+      "date": "2025-05-16",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "image": "images/imola.avif"
+    },
+    {
+      "name": "Monaco Grand Prix",
+      "location": "Monaco",
+      "date": "2025-05-23",
+      "circuit": "Circuit de Monaco",
+      "image": "images/monaco.avif"
+    },
+    {
+      "name": "Spanish Grand Prix",
+      "location": "Barcelona, Spain",
+      "date": "2025-05-30",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "image": "images/barcelona.avif"
+    },
+    {
+      "name": "Canadian Grand Prix",
+      "location": "Montreal, Canada",
+      "date": "2025-06-13",
+      "circuit": "Circuit Gilles Villeneuve",
+      "image": "images/montreal.avif"
+    },
+    {
+      "name": "Austrian Grand Prix",
+      "location": "Spielberg, Austria",
+      "date": "2025-06-27",
+      "circuit": "Red Bull Ring",
+      "image": "images/austria.avif"
+    },
+    {
+      "name": "British Grand Prix",
+      "location": "Silverstone, UK",
+      "date": "2025-07-04",
+      "circuit": "Silverstone Circuit",
+      "image": "images/silverstone.avif"
+    },
+    {
+      "name": "Belgian Grand Prix",
+      "location": "Spa, Belgium",
+      "date": "2025-07-25",
+      "circuit": "Spa-Francorchamps",
+      "image": "images/spa.avif"
+    },
+    {
+      "name": "Hungarian Grand Prix",
+      "location": "Budapest, Hungary",
+      "date": "2025-08-01",
+      "circuit": "Hungaroring",
+      "image": "images/hungary.avif"
+    },
+    {
+      "name": "Dutch Grand Prix",
+      "location": "Zandvoort, Netherlands",
+      "date": "2025-08-29",
+      "circuit": "Zandvoort Circuit",
+      "image": "images/zandvoort.avif"
+    },
+    {
+      "name": "Italian Grand Prix",
+      "location": "Monza, Italy",
+      "date": "2025-09-05",
+      "circuit": "Autodromo Nazionale Monza",
+      "image": "images/monza.avif"
+    },
+    {
+      "name": "Azerbaijan Grand Prix",
+      "location": "Baku, Azerbaijan",
+      "date": "2025-09-19",
+      "circuit": "Baku City Circuit",
+      "image": "images/baku.avif"
+    },
+    {
+      "name": "Singapore Grand Prix",
+      "location": "Singapore",
+      "date": "2025-10-03",
+      "circuit": "Marina Bay Street Circuit",
+      "image": "images/singapore.avif"
+    },
+    {
+      "name": "United States Grand Prix",
+      "location": "Austin, USA",
+      "date": "2025-10-17",
+      "circuit": "Circuit of the Americas",
+      "image": "images/cota.avif"
+    },
+    {
+      "name": "Mexican Grand Prix",
+      "location": "Mexico City, Mexico",
+      "date": "2025-10-24",
+      "circuit": "Autodromo Hermanos Rodríguez",
+      "image": "images/mexico.avif"
+    },
+    {
+      "name": "Brazilian Grand Prix",
+      "location": "Sao Paulo, Brazil",
+      "date": "2025-11-07",
+      "circuit": "Autódromo José Carlos Pace (Interlagos)",
+      "image": "images/brazil.avif"
+    },
+    {
+      "name": "Las Vegas Grand Prix",
+      "location": "Las Vegas, USA",
+      "date": "2025-11-20",
+      "circuit": "Las Vegas Strip Circuit",
+      "image": "images/lasvegas.avif"
+    },
+    {
+      "name": "Qatar Grand Prix",
+      "location": "Losail, Qatar",
+      "date": "2025-11-28",
+      "circuit": "Losail International Circuit",
+      "image": "images/qatar.avif"
+    },
+    {
+      "name": "Abu Dhabi Grand Prix",
+      "location": "Yas Marina, UAE",
+      "date": "2025-12-05",
+      "circuit": "Yas Marina Circuit",
+      "image": "images/abudhabi.avif"
+    }
+  ]
+  

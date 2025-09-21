@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  .card img {
+    height: 200px;
+    object-fit: cover;
+    object-position: top; /* keeps the top (head) visible */
+  }
+  .card {
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+  .h2 {
+    border-left: 5px solid #dc3545; 
+    padding-left: 10px;
+    font-weight: bold; 
+  }
+  .navbar {
+    background: linear-gradient(to right, black, #c30000);
+  }
+  
+  
+  
+  

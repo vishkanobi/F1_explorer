@@ -1,0 +1,129 @@
+[
+    {
+      "name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "nationality": "Dutch",
+      "image": "images/verstappen.avif"
+    },
+    {
+      "name": "Oscar Piastri",
+      "team": "McLaren",
+      "nationality": "Australian",
+      "image": "images/oscar.avif"
+    },
+    {
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "nationality": "British",
+      "image": "images/lando.avif"
+    },
+    {
+      "name": "George Russell",
+      "team": "Mercedes",
+      "nationality": "British",
+      "image": "images/george.avif"
+    },
+    {
+      "name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "nationality": "Italian",
+      "image": "images/kimi.avif"
+    },
+    {
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "nationality": "Monégasque",
+      "image": "images/charles.avif"
+    },
+    {
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "nationality": "British",
+      "image": "images/hamilton.avif"
+    },
+    {
+      "name": "Yuki Tsunoda",
+      "team": "Red Bull Racing",
+      "nationality": "Japanese",
+      "image": "images/tsunoda.avif"
+    },
+    {
+      "name": "Liam Lawson",
+      "team": "Racing Bulls",
+      "nationality": "New Zealander",
+      "image": "images/lawson.avif"
+    },
+    {
+      "name": "Isack Hadjar",
+      "team": "Racing Bulls",
+      "nationality": "French",
+      "image": "images/hadjar.avif"
+    },
+    {
+      "name": "Fernando Alonso",
+      "team": "Aston Martin",
+      "nationality": "Spanish",
+      "image": "images/alonso.avif"
+    },
+    {
+      "name": "Lance Stroll",
+      "team": "Aston Martin",
+      "nationality": "Canadian",
+      "image": "images/stroll.avif"
+    },
+    {
+      "name": "Pierre Gasly",
+      "team": "Alpine",
+      "nationality": "French",
+      "image": "images/gasly.avif"
+    },
+    {
+      "name": "Franco Colapinto",
+      "team": "Alpine",
+      "nationality": "Argentinian",
+      "image": "images/colapinto.avif"
+    },
+    {
+      "name": "Oliver Bearman",
+      "team": "Haas",
+      "nationality": "British",
+      "image": "images/bearman.avif"
+    },
+    {
+      "name": "Esteban Ocon",
+      "team": "Haas",
+      "nationality": "French",
+      "image": "images/ocon.avif"
+    },
+    {
+      "name": "Yuki Tsunoda",
+      "team": "Red Bull Racing",
+      "nationality": "Japanese",
+      "image": "images/tsunoda.avif"
+    },
+    {
+      "name": "Nico Hulkenberg",
+      "team": "Sauber",
+      "nationality": "German",
+      "image": "images/hulkenberg.avif"
+    },
+    {
+      "name": "Gabriel Bortoleto",
+      "team": "Sauber",
+      "nationality": "Brazilian",
+      "image": "images/bortoleto.avif"
+    },
+    {
+      "name": "Alexander Albon",
+      "team": "Williams",
+      "nationality": "Thai-British",
+      "image": "images/albon.avif"
+    },
+    {
+      "name": "Carlos Sainz",
+      "team": "Williams",
+      "nationality": "Spanish",
+      "image": "images/sainz.avif"
+    }
+  ]
+  
